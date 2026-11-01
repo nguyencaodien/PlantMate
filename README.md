@@ -145,7 +145,7 @@ PlantMate được phát triển bằng các công nghệ Android và dịch v�
 | Xác thực | Firebase Authentication |
 | Cơ sở dữ liệu | Cloud Firestore |
 | Lưu trữ tệp | Firebase Storage |
-| Thông báo | Firebase Cloud Messaging |
+| Thông báo | Alarm Manager (Android) |
 | Tích hợp AI | Google Gemini API |
 | Kiến trúc | MVVM + Repository Pattern |
 | Môi trường phát triển | Android Studio |
